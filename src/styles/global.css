@@ -1,0 +1,8 @@
+
+  @media (min-width: 0px) and (max-width : 767px) {
+    .hideMobile{
+              
+ display: none; 
+}
+        .cen01{justify-content: center;}  
+        }
